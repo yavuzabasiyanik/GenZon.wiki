@@ -20,7 +20,11 @@
 
 ## 5. Review Likes
 * Users can see the amount of likes on reviews
-* Logged in users can like and unlike reviews
+* Logged in users can like reviews
+
+## 5. Review Dislikes
+* Users can see the amount of dislikes on reviews
+* Logged in users can dislike reviews
 
 ## 6. Search
 * Users will be able to search a product by the product category and name.
