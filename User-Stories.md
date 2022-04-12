@@ -12,10 +12,10 @@ Acceptance Criteria:
 * As a logged in user, I want to be able to create a product
 
 Acceptance Criteria:
-- [ ] As a logged-in user, I can create a product with a name, description, price, quantity, and category.
+- [ ] As a logged-in user, I can create a product with a name, description, price, img, quantity, and category.
 
 ### **Edit**
-* As a logged-in user, I want to be able to edit the name, description, price, quantity, and category.
+* As a logged-in user, I want to be able to edit the description, price, quantity, and category.
 
 ### **Delete**
 * As a logged in user, I should be able to delete my own product
