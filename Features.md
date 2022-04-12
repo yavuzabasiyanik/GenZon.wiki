@@ -7,26 +7,23 @@
 
 ## 2. Hosting on Heroku
 
-## 3. Videos
-* All users can view all videos
-* Logged in users can post videos with title and description
-* Logged in users can edit title and description
-* Logged in users can delete their own videos
+## 3. Products
+* All users can view all products
+* Logged in users can upload products with name of the product, description, price, quantity and category
+* Logged in users can edit name, description, price, quantity, and category.
+* Logged in users can delete their own products
 
-## 4. Comments
-* Logged in users can view all comments
-* Logged in users can create, edit, or delete their own comments
+## 4. Reviews
+* Logged in users can view all reviews
+* Logged in users can edit their score and text (body).
+* Logged in users can delete their own reviews
 
-## 5. Likes
-* Users can see the amount of likes on videos
-* Logged in users can like and unlike videos
-
-## 5. Comment Likes
-* Users can see the amount of likes on comments
-* Logged in users can like and unlike comments
+## 5. Review Likes
+* Users can see the amount of likes on reviews
+* Logged in users can like and unlike reviews
 
 ## 6. Search
-* Users will be able to search a video by the video title.
+* Users will be able to search a product by the product category and name.
 
 
 
