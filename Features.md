@@ -16,3 +16,17 @@
 ## 4. Comments
 * Logged in users can view all comments
 * Logged in users can create, edit, or delete their own comments
+
+## 5. Likes
+* Users can see the amount of likes on videos
+* Logged in users can like and unlike videos
+
+## 5. Comment Likes
+* Users can see the amount of likes on comments
+* Logged in users can like and unlike comments
+
+## 6. Search
+* Users will be able to search a video by the video title.
+
+
+
