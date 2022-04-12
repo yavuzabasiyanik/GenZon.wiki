@@ -8,3 +8,12 @@
 * Logged out users are redirected to landing page.
 
 ## 2. Hosting on Heroku
+
+## 3. Videos
+* All users can view all videos
+* Logged in users can post videos with title and description
+* Logged in users can delete their own videos
+
+## 4. Comments
+* Logged in users can view all comments
+* Logged in users can create, edit, or delete their own comments
