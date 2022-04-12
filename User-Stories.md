@@ -52,3 +52,40 @@ Acceptance Criteria:
 - [ ] If I am viewing all comments on a video (users/:userId/comments), I see a "Delete" button next to my comments to delete my comments
 - [ ] Once the comment has been deleted, I see that my comment has been deleted from the post
 - [ ] I can delete my own comment from the post by going to comments section at the bottom of the video page.
+
+# Likes
+
+### **Create**
+* As a logged in user, I want to be able to like a video
+
+Acceptance Criteria:
+- [ ] As a logged in user, I can like a video
+
+### **Delete**
+* As a logged in user, I should be able to dislike a video
+
+Acceptance Criteria:
+- [ ] As a logged in user, I can dislike a video
+
+# Comment Likes
+
+### **Create**
+* As a logged in user, I want to be able to like a comment
+
+Acceptance Criteria:
+- [ ] As a logged in user, I can like a comment
+
+### **Delete**
+* As a logged in user, I should be able to dislike a comment
+
+Acceptance Criteria:
+- [ ] As a logged in user, I can dislike a comment
+
+# Search
+
+* As a user, I want to be able to search a video by the title of the video
+
+Acceptance Criteria:
+- [ ] As a user, I can search a video by the title of the video
+
+
