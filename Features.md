@@ -9,8 +9,8 @@
 
 ## 3. Products
 * All users can view all products
-* Logged in users can upload products with name of the product, description, price, quantity and category
-* Logged in users can edit name, description, price, quantity, and category.
+* Logged in users can upload products with name of the product, img,  description, price, quantity and category
+* Logged in users can edit description, price, quantity, and category.
 * Logged in users can delete their own products
 
 ## 4. Reviews
