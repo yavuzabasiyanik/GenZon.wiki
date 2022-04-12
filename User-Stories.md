@@ -24,6 +24,36 @@ Acceptance Criteria:
 - [ ] As a logged in user, I can delete my product
 - [ ] Once the product  has been deleted, I can see that my product has been deleted from my products page
 
+
+
+# Shopping Cart
+
+### **Create**
+* As a logged in user, I want to add new items into my shopping cart.
+
+Acceptance Criteria:
+
+- [ ] When you click add to cart button on the img of the product it adds the product into your shopping cart
+
+### **Read**
+* As a logged in user, I want to be able to view all items I have in my shopping cart
+
+Acceptance Criteria:
+
+- [ ] When I click on a product's page, I am able to view all the reviews I have written
+
+### **Delete**
+* As a logged in user, I want to be able to delete items from my shopping cart
+
+Acceptance Criteria:
+
+- [ ] If I am viewing all items on my shopping cart (users/:userId/shoppingcart), I see a "Delete" button next to items to delete that single item
+- [ ] Once the item has been deleted, I see that my item has been deleted from the shopping cart
+- [ ] I can delete all my items by clicking to delete all button at the bottom of the shopping cart page.
+
+
+
+
 # Reviews
 
 ### **Create**
