@@ -10,6 +10,7 @@
 ## 3. Videos
 * All users can view all videos
 * Logged in users can post videos with title and description
+* Logged in users can edit title and description
 * Logged in users can delete their own videos
 
 ## 4. Comments
